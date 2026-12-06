@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "disease_code": "fmd",
+      "animal_types": [
+        "cow",
+        "buffalo",
+        "goat",
+        "sheep",
+        "pig"
+      ],
+      "required": [
+        "fever",
+        "mouth_blisters"
+      ],
+      "optional": [
+        "drooling",
+        "limping",
+        "foot_lesions",
+        "not_eating"
+      ],
+      "risk": "high",
+      "advice_key": "isolate_animal"
+    },
+    {
+      "disease_code": "lsd",
+      "animal_types": [
+        "cow",
+        "buffalo"
+      ],
+      "required": [
+        "fever",
+        "skin_lumps"
+      ],
+      "optional": [
+        "nasal_discharge",
+        "not_eating",
+        "weight_loss"
+      ],
+      "risk": "high",
+      "advice_key": "isolate_animal"
+    },
+    {
+      "disease_code": "brucellosis",
+      "animal_types": [
+        "cow",
+        "buffalo",
+        "goat",
+        "sheep"
+      ],
+      "required": [
+        "abortion"
+      ],
+      "optional": [
+        "fever",
+        "swollen_udder",
+        "limping"
+      ],
+      "risk": "medium",
+      "advice_key": "avoid_milk_sale"
+    },
+    {
+      "disease_code": "anthrax",
+      "animal_types": [
+        "cow",
+        "buffalo",
+        "goat",
+        "sheep"
+      ],
+      "required": [
+        "sudden_death"
+      ],
+      "optional": [
+        "fever",
+        "breathing_difficulty"
+      ],
+      "risk": "high",
+      "advice_key": "do_not_open_carcass"
+    },
+    {
+      "disease_code": "hs",
+      "animal_types": [
+        "cow",
+        "buffalo"
+      ],
+      "required": [
+        "fever",
+        "breathing_difficulty"
+      ],
+      "optional": [
+        "drooling",
+        "not_eating",
+        "nasal_discharge"
+      ],
+      "risk": "high",
+      "advice_key": "call_vet"
+    }
+  ]
+}

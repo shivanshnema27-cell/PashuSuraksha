@@ -1,0 +1,6 @@
+disease_code,animal_types,required_symptoms,optional_symptoms,risk,advice_key,source
+fmd,cow;buffalo;goat;sheep;pig,fever;mouth_blisters,drooling;limping;foot_lesions;not_eating,high,isolate_animal,DAHD/ICAR FMD guidelines
+lsd,cow;buffalo,fever;skin_lumps,nasal_discharge;not_eating;weight_loss,high,isolate_animal,DAHD LSD guidelines
+brucellosis,cow;buffalo;goat;sheep,abortion,fever;swollen_udder;limping,medium,avoid_milk_sale,DAHD brucellosis guidelines
+anthrax,cow;buffalo;goat;sheep,sudden_death,fever;breathing_difficulty,high,do_not_open_carcass,DAHD anthrax guidelines
+hs,cow;buffalo,fever;breathing_difficulty,drooling;not_eating;nasal_discharge,high,call_vet,DAHD HS guidelines

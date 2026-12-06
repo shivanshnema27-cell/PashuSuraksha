@@ -1,0 +1,8 @@
+streamlit>=1.39
+folium
+streamlit-folium
+plotly
+pandas
+requests
+openpyxl
+streamlit-autorefresh

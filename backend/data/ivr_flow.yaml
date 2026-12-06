@@ -1,0 +1,41 @@
+# IVR call flow for the toll-free number. Executed by backend/app/services/ivr_flow.py (Shivansh).
+# Owner: Shourya. Format: docs/team/README_Shourya.md section Y2.
+version: 1
+start: choose_language
+steps:
+  choose_language:
+    type: menu
+    prompt: ivr_choose_language        # played in Marathi, Hindi, English one after another
+    all_languages: true
+    store: language
+    options: { "1": mr, "2": hi, "3": en }
+    skip_if: known_caller
+    next: ask_village
+  ask_village:
+    type: digits
+    prompt: ivr_ask_village
+    num_digits: 4
+    store: village_short_code
+    not_found_prompt: ivr_village_not_found
+    skip_if: known_caller
+    next: ask_species
+  ask_species:
+    type: menu
+    prompt: ivr_ask_species            # 1 cow, 2 buffalo, 3 goat, 4 other
+    store: animal_type
+    options: { "1": cow, "2": buffalo, "3": goat, "4": other }
+    next: ask_fever
+  ask_fever:           { type: yes_no, prompt: ivr_ask_fever,           store: "symptom:fever",          next: ask_mouth_blisters }
+  ask_mouth_blisters:  { type: yes_no, prompt: ivr_ask_mouth_blisters,  store: "symptom:mouth_blisters", next: ask_not_eating }
+  ask_not_eating:      { type: yes_no, prompt: ivr_ask_not_eating,      store: "symptom:not_eating",     next: ask_skin_lumps }
+  ask_skin_lumps:      { type: yes_no, prompt: ivr_ask_skin_lumps,      store: "symptom:skin_lumps",     next: ask_limping }
+  ask_limping:         { type: yes_no, prompt: ivr_ask_limping,         store: "symptom:limping",        next: ask_sudden_death }
+  ask_sudden_death:    { type: yes_no, prompt: ivr_ask_sudden_death,    store: "symptom:sudden_death",   next: ask_count_sick }
+  ask_count_sick:      { type: digits, prompt: ivr_ask_count_sick, num_digits: 1, store: count_sick,     next: ask_count_dead }
+  ask_count_dead:      { type: digits, prompt: ivr_ask_count_dead, num_digits: 1, store: count_dead,     next: confirm }
+  confirm:
+    type: confirm
+    prompt: ivr_confirm                # "Press 1 to send your report, 2 to start again"
+    options: { "1": submit, "2": ask_species }
+  submit:  { type: submit, next: done }
+  done:    { type: end, prompt: ivr_goodbye }

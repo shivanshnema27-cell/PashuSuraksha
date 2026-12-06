@@ -1,0 +1,6 @@
+village_code,name,block_code,block_name,district_code,district_name,lat,lon,population
+MH-PN-0001,Wagholi,PN-B1,Haveli,PN,Pune,18.5800,73.9800,32000
+MH-PN-0002,Lohegaon,PN-B1,Haveli,PN,Pune,18.5890,73.9170,28000
+MH-PN-0003,Kesnand,PN-B1,Haveli,PN,Pune,18.6150,73.9700,9000
+MH-PN-0004,Hinjewadi,PN-B2,Mulshi,PN,Pune,18.5912,73.7380,45000
+MH-NS-0013,Sinnar,NS-B1,Sinnar,NS,Nashik,19.8458,73.9967,40000

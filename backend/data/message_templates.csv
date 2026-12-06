@@ -1,0 +1,27 @@
+key,language,channel,body
+alert_outbreak_high,en,sms,ALERT: {disease} cases found near {village}. {advice} Call the vet: {vet_phone}.
+alert_outbreak_high,en,push,ALERT: {disease} cases found near {village}. {advice} Call the vet: {vet_phone}.
+alert_outbreak_high,en,voice,ALERT: {disease} cases found near {village}. {advice} Call the vet: {vet_phone}.
+alert_outbreak_medium,en,sms,Warning: possible {disease} near {village}. {advice} Vet: {vet_phone}.
+alert_outbreak_medium,en,push,Warning: possible {disease} near {village}. {advice} Vet: {vet_phone}.
+advice_isolate_animal,en,sms,Keep sick animals away from the herd and do not take them to the market.
+advice_isolate_animal,en,push,Keep sick animals away from the herd and do not take them to the market.
+advice_isolate_animal,en,voice,Keep sick animals away from the herd and do not take them to the market.
+advice_call_vet,en,sms,Call your vet immediately.
+advice_call_vet,en,push,Call your vet immediately.
+advice_call_vet,en,voice,Call your vet immediately.
+advice_avoid_milk_sale,en,sms,Do not sell or drink raw milk from affected animals.
+advice_avoid_milk_sale,en,push,Do not sell or drink raw milk from affected animals.
+advice_avoid_milk_sale,en,voice,Do not sell or drink raw milk from affected animals.
+advice_do_not_open_carcass,en,sms,Do not open or touch the dead animal. Call the vet.
+advice_do_not_open_carcass,en,push,Do not open or touch the dead animal. Call the vet.
+advice_do_not_open_carcass,en,voice,Do not open or touch the dead animal. Call the vet.
+advice_vaccinate_herd,en,sms,Vaccinate all animals as advised by your vet.
+advice_vaccinate_herd,en,push,Vaccinate all animals as advised by your vet.
+advice_consult_vet,en,sms,Please consult your vet.
+advice_consult_vet,en,push,Please consult your vet.
+advice_report_deaths,en,sms,Report every death to the vet.
+advice_report_deaths,en,push,Report every death to the vet.
+sms_case_created,en,sms,Your case {case_id} is registered. A vet will contact you.
+sms_case_status,en,sms,Case {case_id} update: {status}.
+sms_format_help,en,sms,"To report send: REP <village code> <animal> <symptoms> <number sick>. Example: REP 0012 cow fever,mouth_blisters 2"

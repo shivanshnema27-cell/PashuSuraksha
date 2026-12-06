@@ -1,0 +1,11 @@
+# Replace the placeholders with real GitHub usernames (scripts/setup_github.sh does it for you).
+*                                   @SHIVANSH_GITHUB
+/backend/app/services/alert_delivery.py  @OM_GITHUB @SHIVANSH_GITHUB
+/backend/app/services/weather.py         @OM_GITHUB @SHIVANSH_GITHUB
+/backend/data/                      @SHOURYA_GITHUB @SHIVANSH_GITHUB
+/docs/testing/                      @SHOURYA_GITHUB
+/docs/presentation/                 @SHOURYA_GITHUB @SHIVANSH_GITHUB
+/app/                               @SHREYANSH_GITHUB @SHIVANSH_GITHUB
+/website/                           @OM_GITHUB @SHIVANSH_GITHUB
+/docs/API_CONTRACT.md               @SHIVANSH_GITHUB
+/database/                          @SHIVANSH_GITHUB

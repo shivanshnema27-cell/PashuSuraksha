@@ -1,0 +1,20 @@
+name: website-ci
+on:
+  push:
+    paths: ["website/**", ".github/workflows/website-ci.yml"]
+  pull_request:
+    paths: ["website/**", ".github/workflows/website-ci.yml"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: website
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - name: Compile all pages
+        run: python -m compileall -q .
